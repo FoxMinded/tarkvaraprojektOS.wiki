@@ -2,10 +2,12 @@ to be filled
 
 In the following content the word _system_ represents the web application. The word _user_ represents a person who is using the web application.
 
-1. The user should be able to select dataset that he is interested in.
+1. The user should be able to select dataset that he is interested in. (Datasets are listed like in planetos homepage?) 
 1. The user should be able to select variables to minimize the data.(what variables to select and how to select not agreed on yet)
-1. The user should be able to select station from where the wheather data is collected if possible. 
-1. The user should be able to select area in the map. (how, to be decided)
+1. The user should be able to select station from where the weather data is collected.
+    1. If currently viewed dataset doesn't include stations then there is no option to choose station.
+    1. If there are stations available, user can select multiple stations to combine data into one graphic. ( not sure about this) 
+1. The user should be able to select area in the map. (how, to be decided, maybe like in opennex website)
     1. The user should be able to zoom in and out in the map.
     1. The user should be able to cancel chosen area.
     1. The user should be able to reselect area.
