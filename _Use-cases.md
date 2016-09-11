@@ -1,3 +1,3 @@
 to be filled
 
-[[test use case| _test]]
+[[Use case 1: "name"| _use case1]]
