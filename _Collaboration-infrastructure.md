@@ -6,3 +6,6 @@ to be filled.
 * The requirements are entered in the Wiki.
     * [Functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
     * [Non-functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Non-functional-requirements)
+* GitHub issue tracker is in use
+    * [Issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues)
+
