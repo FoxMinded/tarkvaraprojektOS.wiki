@@ -30,3 +30,19 @@ We gather feedback from customer via meetings from face to face and online via s
 A task is DONE when the task's assignee has marked corresponding issue from the issue tracker to state 'Closed' and there are no complications.
 
 * **Scope**
+
+    * Iteration 1 tasks:
+        * Write down initial functional and non-functional requirements, create github wiki structure, create issues when estimated tasks are done, write use cases, assign roles and responsibilities 
+        *  TODO make iteration 1 issue milestone and issues under it and link to it
+
+    * Iteration 2 tasks:
+        * Create basic project structure, Create initial application structure, create initial components (at least main use case is working - selecting datasets, variables, area of interest), add graph, describe build process and deployment, detailed requirements, initial mockups and UI design, improve iteration 3 tasks 
+        *  TODO make iteration 2 issue milestone and issues under it and link to it
+
+    * Iteration 3 tasks:
+        * functionality in application covers core use cases (what exactly in discussion), add automated tests, all requirements are identified, improve UI ,improve iteration 3 tasks  
+        * TODO make iteration 3 issue milestone and issues under it and link to it
+
+    * Iteration 4 tasks:
+        * functionality in application covers all requirements
+        * TODO make iteration 4 issue milestone and issues under it and link to it
