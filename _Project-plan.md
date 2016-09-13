@@ -15,7 +15,7 @@ to be filled.
 * **Work process**
 
     * How and using what materials the customer is going to understand what you are going to build and how do you determine that the customer is accepting your solution proposal?
-We keep constantly in touch with the customer via skype, slack or face to face meetings to show our progress, what is done and what is needed to implement and discuss future ideas.
+We keep constantly in touch with the customer via email, slack or face to face meetings to show our progress, what is done and what is needed to implement and discuss future ideas.
 
     * How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)?
 At the moment everyone is constantly contributing to new ideas and how to solve them also we wll decide in group who will implement what tasks and who will test them. Verification and validation is responsibility for all people involved in this project.
