@@ -9,9 +9,9 @@ to be filled.
 * **Communication means**
 
     * We will try to meet face to face with our client once a week, if not possible we will schedule an online meeting via google hangouts.
-    * For urgent matters we can contact our client thorough Slack.
+    * For urgent matters we can contact our client through Slack.
     * The development team uses Skype for online communication.
-    * The development team tries to have face to face meetings as many as possible.
+    * The development team tries to have face to face meetings as often as possible.
 * **Work process**
 
     * How and using what materials the customer is going to understand what you are going to build and how do you determine that the customer is accepting your solution proposal?
