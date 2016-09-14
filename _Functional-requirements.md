@@ -9,7 +9,7 @@ In the following content the word _system_ represents the web application. The w
     1. If currently viewed dataset doesn't include stations then there is no option to choose station.
     1. If there are stations available, user can select multiple stations to combine data into one graphic. ( not sure about this) 
 1. The user should be able to select area in the map.
-    1. The user should be able to zoom in and out in the map.
+    1. The user should be able to zoom in and out of the map.
     1. The user should be able to cancel chosen area.
     1. The user should be able to reselect area.
 1. The user should be able to add another dataset from the system. (how system displays it, to be decided)
