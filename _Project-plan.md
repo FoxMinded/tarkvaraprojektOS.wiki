@@ -2,13 +2,13 @@ to be filled.
 
 * **Roles in project**
 
-    * Mari-Liis -sdgsdgsdag
-    * Eirik
-    * Kristiine
-    * Reio
+    * Mari-Liis - developer
+    * Eirik - developer
+    * Kristiine - developer
+    * Reio - developer
 * **Communication means**
 
-    * We will try to meet face to face with our client once a week, if not possible we will make a online meeting via google hangouts.
+    * We will try to meet face to face with our client once a week, if not possible we will schedule an online meeting via google hangouts.
     * For urgent matters we can contact our client thorough Slack.
     * The development team uses Skype for online communication.
     * The development team tries to have face to face meetings as many as possible.
