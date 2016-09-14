@@ -3,12 +3,12 @@ to be filled
 In the following content the word _system_ represents the web application. The word _user_ represents a person who is using the web application.
 
 1. The user should be able to select dataset that he is interested in from the selection from dropdown menu. 
-1. The user should be able to select variables to minimize the data.(what variables to select and how to select not agreed on yet)
-1. The user should be able to select a time range they are interested in.
-1. The user should be able to select station from where the weather data is collected.
+1. After selecting the dataset, the user should be able to select a variable from the selected dataset they are interested in (what variables to select and how to select not agreed on yet). 
+1. The user should be able to select a start time and end time they are interested in via a calendar element.
+1. The user should be able to select station (where the dataset has stations) from where the weather data is collected.
     1. If currently viewed dataset doesn't include stations then there is no option to choose station.
     1. If there are stations available, user can select multiple stations to combine data into one graphic. ( not sure about this) 
-1. The user should be able to select area in the map. (how, to be decided, maybe like in opennex website)
+1. The user should be able to select area in the map.
     1. The user should be able to zoom in and out in the map.
     1. The user should be able to cancel chosen area.
     1. The user should be able to reselect area.
