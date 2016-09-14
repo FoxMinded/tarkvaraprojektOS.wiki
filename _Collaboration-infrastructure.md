@@ -13,8 +13,8 @@ to be filled.
     * The requirements are entered in the Wiki.
         * [Functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
         * [Non-functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Non-functional-requirements)
-* GitHub issue tracker is in use
-    * [Issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues)
+* GitHub
+    * Issue tracker is in use
+        * [Issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues)
     * Tasks for the 2nd iteration are entered and assigned to team members. (link to iteration 2 milestone issues)
-    * 
 
