@@ -16,5 +16,6 @@ to be filled.
 * GitHub
     * Issue tracker is in use
         * [Issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues)
-    * Tasks for the 2nd iteration are entered and assigned to team members. (link to iteration 2 milestone issues)
+    * Tasks for the 2nd iteration are entered and assigned to team members.
+        * [Iteration 2 tasks in issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/milestone/2)
 
