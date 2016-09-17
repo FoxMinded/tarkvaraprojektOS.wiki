@@ -33,11 +33,11 @@ A task is DONE when the task's assignee has marked corresponding issue from the 
 
     * Iteration 1 tasks:
         * Write down initial functional and non-functional requirements, create github wiki structure, create issues when estimated tasks are done, write use cases, assign roles and responsibilities 
-        *  TODO make iteration 1 issue milestone and issues under it and link to it
+        *  [Iteration 1 tasks in issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+milestone%22)
 
     * Iteration 2 tasks:
         * Create basic project structure, Create initial application structure, create initial components (at least main use case is working - selecting datasets, variables, area of interest), add graph, describe build process and deployment, detailed requirements, initial mockups and UI design, improve iteration 3 tasks 
-        *  TODO make iteration 2 issue milestone and issues under it and link to it
+        *  [Iteration 2 tasks in issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2+milestone%22)
 
     * Iteration 3 tasks:
         * functionality in application covers core use cases (what exactly in discussion), add automated tests, all requirements are identified, improve UI ,improve iteration 3 tasks  
