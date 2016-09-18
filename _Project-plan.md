@@ -5,6 +5,8 @@
     * Eirik - developer
     * Kristiine - developer
     * Reio - developer
+    * We will experiment with trying on different roles during this development project since none of us has a lot experience with specifics of design or testing or back-end processes. Also communication with the client isn't one persons task but rather everyone is involved and through Slack everyone can contribute to the discussion.
+
 * **Communication means**
 
     * We will try to meet face to face with our client once a week, if not possible we will schedule an online meeting via google hangouts.
