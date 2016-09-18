@@ -45,3 +45,10 @@ A graph is generated for given variables and timeframe based on requests from th
 (8) The user should be able to visualise a single dataset.
 
 (10) After the user has selected area and variables and pressed button to receive data, the system should draw a graph with a legend on user interface.(what kind of graph, depends on data selected)
+
+### Related issues:
+* [Select area](https://github.com/FoxMinded/tarkvaraprojektOS/issues/12)
+* [Select dataset](https://github.com/FoxMinded/tarkvaraprojektOS/issues/15)
+* [Select variable](https://github.com/FoxMinded/tarkvaraprojektOS/issues/16)
+* [Select start and end date](https://github.com/FoxMinded/tarkvaraprojektOS/issues/13)
+* [Graph visualization](https://github.com/FoxMinded/tarkvaraprojektOS/issues/17)
