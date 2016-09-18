@@ -46,6 +46,8 @@ A graph is generated for given variables and timeframe based on requests from th
 
 (10) After the user has selected area and variables and pressed button to receive data, the system should draw a graph with a legend on user interface.(what kind of graph, depends on data selected)
 
+[Functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
+
 ### Related issues:
 * [Select area](https://github.com/FoxMinded/tarkvaraprojektOS/issues/12)
 * [Select dataset](https://github.com/FoxMinded/tarkvaraprojektOS/issues/15)
