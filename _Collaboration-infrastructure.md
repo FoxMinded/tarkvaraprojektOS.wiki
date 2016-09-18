@@ -1,4 +1,3 @@
-to be filled.
 * **VCS**
     * GitHub VCS is in use.
     * The repository is created with the basic project structure in it. 
