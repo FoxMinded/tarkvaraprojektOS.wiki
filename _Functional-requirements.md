@@ -2,14 +2,14 @@ In the following content the word _system_ represents the web application. The w
 
 1. The user should be able to select dataset that he is interested in from the selection from dropdown menu. 
 1. After selecting the dataset, the user should be able to select a variable from the selected dataset they are interested in. 
-1. The user should be able to select a start time and end time they are interested in via a calendar element.
+1. The user should be able to select a start time and end time (in UTC time) they are interested in via a calendar element.
 1. The user should be able to select station (when the dataset has stations) from where the weather data is collected.
     1. If currently viewed dataset doesn't include stations then there is no option to choose station.
     1. If there are stations available, user can select multiple stations to combine data into one graphic. 
 1. The user should be able to select area in the map.
-    1. The user should be able to zoom in and out of the map.
-    1. The user should be able to cancel chosen area.
-    1. The user should be able to reselect area.
+    1. The user should be able to zoom in and out of the map with a button click.
+    1. The user should be able to cancel chosen area by clicking a button "remove area" on the corner of the map.
+    1. The user should be able to reselect area by clicking a button "create area" on the corner of the map.
 1. The user should be able to add another dataset from the system.
 1. The user should be able to combine graphs from different datasets side by side on the same page. [[Use case: Creating multiple graphs|_Use-case:-Creating-multiple-graphs]]
 1. The user should be able to visualize a single dataset. [[Use case: Visualizing a single dataset|_Use-case:-Visualizing-single-dataset]]
