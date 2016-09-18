@@ -4,6 +4,7 @@
     * Eirik 
     * Kristiine 
     * Reio
+
 We will experiment with trying on different roles during this development project since none of us has a lot experience with specifics of design, testing or back-end processes. Also communication with the client isn't one persons task but rather everyone is involved and through Slack everyone can contribute to the discussion.
 
 * **Communication means**
