@@ -20,3 +20,6 @@ User has already created at least one graph.
 (7) The user should be able to combine graphs from different datasets side by side on the same page. 
 
 (1)-(5),(8),(10) from the use case 'Visualizing single dataset'.
+
+[Functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
+
