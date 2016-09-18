@@ -1,4 +1,4 @@
-1. Our web application is expected to be up 24/7, if updates or unexpected errors occur, the users are notified about downtime.
+1. Our web application is expected to be up 24/7, if major updates or unexpected errors occur, the users are notified about downtime in the web application.
 1. How long it takes to draw the graph in the drawing area depends on how voluminous the data is but it should be less than 5 seconds.
 1. 100% of CSS-files that are written by project members should have 0 CSS errors measured by the W3C CSS Validation Service.(Reliability)
 1. If system can't access API, explicit and intelligible error message will be displayed to the user.
