@@ -1,5 +1,3 @@
-to be filled
-
 In the following content the word _system_ represents the web application. The word _user_ represents a person who is using the web application.
 
 1. The user should be able to select dataset that he is interested in from the selection from dropdown menu. 
@@ -22,5 +20,4 @@ In the following content the word _system_ represents the web application. The w
     1. The system should receive back data in JSON format.
     1. The system should analyze the JSON data and draw a graph.
     1. If there is no data to analyze the system should notice the user.  
-1. The user should be able to save currently selected configurations.
 1. The user should be able to share user defined configurations using permalinks. [[Use case: Sharing|_Use-case:-Sharing]]
