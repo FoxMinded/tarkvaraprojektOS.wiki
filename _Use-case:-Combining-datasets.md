@@ -16,3 +16,5 @@ User chooses another pair of graphs and proceeds as with the main success scenar
 
 ### Functional requirement covered:
 (9) The user should be able to combine different dataset graphs into one. Use case: Combining datasets
+(1)-(5),(8),(10) from the use case 'Visualizing single dataset'.
+(7) from the use case 'Creating multiple graphs'.
