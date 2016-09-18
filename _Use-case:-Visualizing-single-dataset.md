@@ -16,7 +16,7 @@ Information exists for chosen timeframe or a forecast is calculated for the futu
 5. User clicks 'Generate graph'.
 A graph is generated for given variables and timeframe based on requests from the database.
 
-### Alternate success scenario:
+### Alternate scenario:
 1. User selects an area on the map they want the information on by clicking on the map. 
 The chosen area does not contain a stations from our database. 
 User selects either a broader area or another area of interest.
