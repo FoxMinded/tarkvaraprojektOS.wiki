@@ -13,7 +13,8 @@ Possible variables for given dataset are added to the drop-down menu named 'vari
 Timeframe is limited based on chosen variables and location - forecast for the future might be forbidden or limited for a certain amount of time (for example, a year).
 4. User picks the timeframe they want the information for.
 Information exists for chosen timeframe or a forecast is calculated for the future.
-5. A graph is generated for given variables and timeframe based on requests from the database.
+5. User clicks 'Generate graph'.
+A graph is generated for given variables and timeframe based on requests from the database.
 
 ### Alternate success scenario:
 1. User selects an area on the map they want the information on by clicking on the map. 
@@ -27,7 +28,8 @@ No information is available for a given variable yet.
 User picks another variable or fewer variables than the first time.
 4. User picks the timeframe they want the information for.
 User cannot find information for chosen timeframe and goes back to point (3) to pick another variables or to point (1) to pick another location.
-5. A graph is generated for given variables and timeframe based on requests from the database.
+5. User clicks 'Generate graph'.
+A graph is generated for given variables and timeframe based on requests from the database.
 
 ### Functional requirement covered:
 (1) The user should be able to select dataset that he is interested in from the selection from dropdown menu.
