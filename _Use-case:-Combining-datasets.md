@@ -15,7 +15,7 @@ If the variable units of the two graphs differ, distinct charts are used to diff
 User chooses another pair of graphs with the same variable units and proceeds as with the main success scenario.
 
 ### Functional requirement covered:
-(9) The user should be able to combine different dataset graphs into one. Use case: Combining datasets
+(9) The user should be able to combine different dataset graphs into one.
 
 (1)-(5),(8),(10) from the use case 'Visualizing single dataset'.
 
