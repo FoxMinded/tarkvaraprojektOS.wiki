@@ -12,7 +12,7 @@ User has already created at least one graph.
 
 ### Alternate scenario: 
 1. User pushes the button 'Add another graph'. An error message appears with the message that too many graphs are already visualized.
-2. User chooses option 'Remove graph' for at least one of the graphs currently visualized. (?? to be added to the mock-up)
+2. User chooses option 'Remove graph' for at least one of the graphs currently visualized.
 3. User goes through the process of creating a new graph as described in the use case of 'Visualizing single dataset'.
 4. New graph is created below(?next to?) the old graph. 
 
