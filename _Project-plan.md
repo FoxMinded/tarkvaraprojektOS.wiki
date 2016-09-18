@@ -1,11 +1,10 @@
-
 * **Roles in project**
 
-    * Mari-Liis - developer
-    * Eirik - developer
-    * Kristiine - developer
-    * Reio - developer
-    * We will experiment with trying on different roles during this development project since none of us has a lot experience with specifics of design or testing or back-end processes. Also communication with the client isn't one persons task but rather everyone is involved and through Slack everyone can contribute to the discussion.
+    * Mari-Liis
+    * Eirik 
+    * Kristiine 
+    * Reio
+We will experiment with trying on different roles during this development project since none of us has a lot experience with specifics of design, testing or back-end processes. Also communication with the client isn't one persons task but rather everyone is involved and through Slack everyone can contribute to the discussion.
 
 * **Communication means**
 
@@ -13,6 +12,7 @@
     * For urgent matters we can contact our client through Slack.
     * The development team uses Skype for online communication.
     * The development team tries to have face to face meetings as often as possible.
+
 * **Work process**
 
     * **How and using what materials the customer is going to understand what you are going to build and how do you determine that the customer is accepting your solution proposal?**
