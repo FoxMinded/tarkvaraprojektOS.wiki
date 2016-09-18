@@ -2,10 +2,10 @@
 User
 
 ### Preconditions: 
-User has generated two graphs with the same timeframe, but not neccessarily the same variables (?? or have to be the same - to be decided).
+User has generated two graphs with the same timeframe and same variable unit.
 
 ### Main success scenario:
-1. User clicks the button 'Combine graphs'(? to be added to the mockups?).
+1. User clicks the button 'Combine graphs'.
 2. Two graphs are reloaded into one graph that contains the information of both datasets. The legend is also reloaded.
 The graph is scaled appropriately.
 If the variables of the two graphs differ, distinct charts are used to differentiate the results (bar chart, line chart etc).
