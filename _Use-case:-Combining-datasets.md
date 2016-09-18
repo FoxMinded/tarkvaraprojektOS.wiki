@@ -20,3 +20,6 @@ User chooses another pair of graphs with the same variable units and proceeds as
 (1)-(5),(8),(10) from the use case 'Visualizing single dataset'.
 
 (7) from the use case 'Creating multiple graphs'.
+
+[Functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
+
