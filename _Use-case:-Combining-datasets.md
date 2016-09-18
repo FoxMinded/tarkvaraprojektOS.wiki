@@ -10,7 +10,7 @@ User has generated two graphs with the same timeframe and same variable unit.
 The graph is scaled appropriately.
 If the variables of the two graphs differ, distinct charts are used to differentiate the results (bar chart, line chart etc).
 
-### Alternate success scenario:
+### Alternate scenario:
 1. No possibility of combining datasets exists for the two given graphs.
 User chooses another pair of graphs and proceeds as with the main success scenario.
 
