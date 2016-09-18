@@ -16,3 +16,5 @@ User has created at least one graph.
 (11) The user should be able to share currently selected configurations.
 
 (1)-(5),(8),(10) from the use case 'Visualizing single dataset'.
+
+[Functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
