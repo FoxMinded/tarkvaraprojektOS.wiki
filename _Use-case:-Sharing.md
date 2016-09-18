@@ -13,4 +13,5 @@ User has created at least one graph.
 
 ### Functional requirement covered:
 (11) The user should be able to save currently selected configurations.
+
 (1)-(5),(8),(10) from the use case 'Visualizing single dataset'.
