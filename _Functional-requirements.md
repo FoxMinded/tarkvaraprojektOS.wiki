@@ -13,9 +13,9 @@ In the following content the word _system_ represents the web application. The w
     1. The user should be able to cancel chosen area.
     1. The user should be able to reselect area.
 1. The user should be able to add another dataset from the system. (how system displays it, to be decided)
-1. The user should be able to combine graphs from different datasets side by side on the same page. [[Use case: Creating multiple graphs|Use-case:-Creating-multiple-graphs]]
-1. The user should be able to visualise a single dataset. [[Use case: Visualizing a single dataset|Use-case:-Visualizing-single-dataset]]
-1. The user should be able to combine different dataset graphs into one. [[Use case: Combining datasets|Use-case:-Combining-datasets]]
+1. The user should be able to combine graphs from different datasets side by side on the same page. [[Use case: Creating multiple graphs|_Use-case:-Creating-multiple-graphs]]
+1. The user should be able to visualise a single dataset. [[Use case: Visualizing a single dataset|_Use-case:-Visualizing-single-dataset]]
+1. The user should be able to combine different dataset graphs into one. [[Use case: Combining datasets|_Use-case:-Combining-datasets]]
     1. TODO - how and when can different graphs be merged into one?
 1. After the user has selected area and variables and pressed button to receive data, the system should draw a graph with a legend on user interface.(what kind of graph, depends on data selected)
     1. The system should make an inquiry on the data.planetos.com API with the selected variables.
@@ -23,4 +23,4 @@ In the following content the word _system_ represents the web application. The w
     1. The system should analyze the JSON data and draw a graph.
     1. If there is no data to analyze the system should notice the user. (how, to be decided)  
 1. The user should be able to save currently selected configurations. (how, to be decided)
-1. The user should be able to share user defined configurations using permalinks. [[Use case: Sharing|Use-case:-Sharing]]
+1. The user should be able to share user defined configurations using permalinks. [[Use case: Sharing|_Use-case:-Sharing]]
