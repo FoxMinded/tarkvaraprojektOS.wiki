@@ -30,4 +30,16 @@ User cannot find information for chosen timeframe and goes back to point (3) to 
 5. A graph is generated for given variables and timeframe based on requests from the database.
 
 ### Functional requirement covered:
+(1) The user should be able to select dataset that he is interested in from the selection from dropdown menu.
 
+(2) After selecting the dataset, the user should be able to select a variable from the selected dataset they are interested in (what variables to select and how to select not agreed on yet).
+
+(3) The user should be able to select a start time and end time they are interested in via a calendar element.
+
+(4) The user should be able to select station (when the dataset has stations) from where the weather data is collected.
+
+(5) The user should be able to select area in the map.
+
+(8) The user should be able to visualise a single dataset.
+
+(10) After the user has selected area and variables and pressed button to receive data, the system should draw a graph with a legend on user interface.(what kind of graph, depends on data selected)
