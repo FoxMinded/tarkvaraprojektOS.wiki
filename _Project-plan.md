@@ -1,4 +1,3 @@
-to be filled.
 
 * **Roles in project**
 
