@@ -21,4 +21,4 @@ In the following content the word _system_ represents the web application. The w
     1. The system should analyze the JSON data and draw a graph.
     1. If there is no data to analyze the system should notice the user.  
 1. The user should be able to share user defined configurations using permalinks. [[Use case: Sharing|_Use-case:-Sharing]]
-1. The user should be able to remove graph.
+1. The user should be able to remove graph by clicking "remove" button.
