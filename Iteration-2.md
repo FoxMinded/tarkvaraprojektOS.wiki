@@ -9,7 +9,7 @@
 * [[Build process & deployment|_Build process & deployment]]
 * [[Continuous Integration|_Continuous Integration]]
 * Scope
-* [Requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
+* [Detailed Requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
 * UI mockups
 * VCS
 * Issue tracker
