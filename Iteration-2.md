@@ -2,7 +2,7 @@
 
 ## Features
 
-* In terms of core functionality, the user can generate a single graph on the basis on of a point picked from a map, on a dataset and 1 of it's variables.
+* In terms of core functionality, the user can generate a single graph by picking a point from a map, selecting dataset and 1 of it's variables and choosing start and end date.
 
 ## Work done on per grading criteria:
 * [[Release notes|_Release notes]]
