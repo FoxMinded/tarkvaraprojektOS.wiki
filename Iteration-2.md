@@ -8,9 +8,8 @@
 * [[Release notes|_Release notes]]
 * [[Build process & deployment|_Build process & deployment]]
 * [[Continuous Integration|_Continuous Integration]]
-* Scope
+* [Scope](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Project-plan)
 * [Detailed Requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
 * UI mockups
 * VCS
 * Issue tracker
-* Wiki
