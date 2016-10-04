@@ -1,7 +1,7 @@
 # Features
 For iteration 2 the following features are supported by the system:
-* Selecting point from the map - user can select point, drag it to preferred position and remove it. On the map it is also possible to zoom in and out and under the map you can see your point coordinates. 
-* Selecting dataset from drop-down menu (currently 2 datasets are available) - after selecting dataset variable selecting input activates and it is populated with variables from corresponding dataset.
-* Selecting variable from drop-down menu - after selecting variable user can press button "generate graph".
-* Selecting start and end date - user can select start and end date from the range s/he wants data, if user doesn't select start and end date then the default start date is current date and end date is datasets max date. Also user can't select later start date than end date.
-* Generating graph depending on what input is provided - when user clicks button "generate graph" the system provides user with bar and line graph including values from chosen data. If user has not selected point from map, dataset and variable the system provides with notification that to get the graph you have to choose point from map, dataset and variable.
+* **Selecting point from the map** - user can select point, drag it to preferred position and remove it. On the map it is also possible to zoom in and out and under the map you can see your point coordinates. 
+* **Selecting dataset from drop-down menu** (currently 2 datasets are available) - after selecting dataset variable selecting input activates and it is populated with variables from corresponding dataset.
+* **Selecting variable from drop-down menu** - after selecting variable user can press button "generate graph".
+* **Selecting start and end date** - user can select start and end date from the range s/he wants data, if user doesn't select start and end date then the default start date is current date and end date is datasets max date. Also user can't select later start date than end date.
+* **Generating graph depending on what input is provided** - when user clicks button "generate graph" the system provides user with bar and line graph including values from chosen data. If user has not selected point from map, dataset and variable the system provides with notification that to get the graph you have to choose point from map, dataset and variable.
