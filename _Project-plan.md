@@ -42,7 +42,7 @@ A task is DONE when the task's assignee has marked corresponding issue from the 
         *  [Iteration 2 tasks in issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues?q=is%3Aissue+milestone%3A%22Iteration+2+milestone%22)
 
     * Iteration 3 tasks:
-        * functionality in application covers core use cases (what exactly in discussion), add automated tests, all requirements are identified, improve UI ,improve iteration 3 tasks  
+        * functionality in application covers core use cases: add multiple graphs, remove, modify graph, combine graphs, add automated tests, all requirements are identified, improve UI ,improve iteration 4 tasks  
         * [Iteration 3 tasks in issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues?q=is%3Aissue+milestone%3A%22Iteration+3+milestone%22)
 
     * Iteration 4 tasks:
