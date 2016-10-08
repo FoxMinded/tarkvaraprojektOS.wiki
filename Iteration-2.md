@@ -13,3 +13,4 @@
 * UI mockups
 * VCS
 * Issue tracker
+* [[Customer meeting notes|_Customer meeting]]
