@@ -54,3 +54,6 @@ A graph is generated for given variables and timeframe based on requests from th
 * [Select variable](https://github.com/FoxMinded/tarkvaraprojektOS/issues/16)
 * [Select start and end date](https://github.com/FoxMinded/tarkvaraprojektOS/issues/13)
 * [Graph visualization](https://github.com/FoxMinded/tarkvaraprojektOS/issues/17)
+
+### Related mockups
+[Focus on one graph](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_UI-mockups#focus-on-one-graph)
