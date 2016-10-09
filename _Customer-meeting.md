@@ -14,9 +14,9 @@ Attendees : Client and Eirik, Kristiine, Reio
 Duration : 1 hour
 
 Topics discussed :
-* 
-* 
-* 
+*  using API 
+*  talking over requirements and the initial wireframes
+
 
 # First meeting : 16.09
 Attendees : Client and whole development team
