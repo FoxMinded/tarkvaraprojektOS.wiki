@@ -9,4 +9,7 @@
 1. The application is now running at localhost:3000 and you can access it via web browser. 
 
 ### Deploying to Heroku
-1. TODO
+1. Make sure that you have a free Heroku account, and that you have Node.js and npm installed.
+1. Download the Heroku CLI (Command line interface).
+1. Log in using the email address and password you used when creating your Heroku account
+* $ heroku login
