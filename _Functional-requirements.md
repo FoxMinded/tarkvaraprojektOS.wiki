@@ -16,7 +16,7 @@ In the following content the word _system_ represents the web application. The w
 1. The user should be able to combine graphs from different datasets side by side on the same page. [[Use case: Creating multiple graphs|_Use-case:-Creating-multiple-graphs]] [#25](https://github.com/FoxMinded/tarkvaraprojektOS/issues/25)
 1. The user should be able to visualize a single dataset. [[Use case: Visualizing a single dataset|_Use-case:-Visualizing-single-dataset]] [#17](https://github.com/FoxMinded/tarkvaraprojektOS/issues/17)
 1. The user should be able to combine different dataset graphs into one. [[Use case: Combining datasets|_Use-case:-Combining-datasets]] [#26](https://github.com/FoxMinded/tarkvaraprojektOS/issues/26)
-1. After the user has selected area and variables and pressed button to generate graph, the system should draw a graph with a legend on user interface.
+1. After the user has selected area and variables and pressed button to generate graph, the system should draw a graph with a legend on UI and also show units and the name of variables on the graphs's axises.
     1. The system should make an inquiry on the data.planetos.com API with the selected variables.
     1. The system should receive back data in JSON format.
     1. The system should analyze the JSON data and draw a graph.
