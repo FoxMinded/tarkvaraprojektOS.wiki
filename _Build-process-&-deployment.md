@@ -8,7 +8,7 @@
   * `npm install`
 1. Run the project server with:
   * `npm start`
-1. The application is now running at localhost:3000 and you can access it via web browser. 
+1. The application is now running at `localhost:3000` and you can access it via web browser. 
 
 ### Deploying to Heroku with node.js
 1. Make sure that you have a free [Heroku account](https://signup.heroku.com/dc), and that you have Node.js and npm installed.
