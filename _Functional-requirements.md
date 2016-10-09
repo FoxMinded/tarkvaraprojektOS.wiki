@@ -1,6 +1,6 @@
 In the following content the word _system_ represents the web application. The word _user_ represents a person who is using the web application. (#nr behind a requirement links to the corresponding issue).
-Station- an institution that collects weather data
-Dataset- A collection of information (In our project's context, it is weather data).
+* Station- an institution that collects weather data
+* Dataset- A collection of information (In our project's context, it is weather data).
 
 1. The user should be able to select dataset that he is interested in from the selection from dropdown menu. [#15](https://github.com/FoxMinded/tarkvaraprojektOS/issues/15)
 1. After selecting the dataset, the user should be able to select a variable from the selected dataset they are interested in. [#16](https://github.com/FoxMinded/tarkvaraprojektOS/issues/16)
