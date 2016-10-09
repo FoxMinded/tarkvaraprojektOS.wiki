@@ -11,6 +11,5 @@
 * [Scope](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Project-plan)
 * [Detailed Requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
 * [[UI mockups|_UI mockups]]
-* VCS
-* Issue tracker
+* [Issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues)
 * [[Customer meeting notes|_Customer meeting]]
