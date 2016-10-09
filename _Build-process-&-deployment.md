@@ -12,7 +12,7 @@
 1. Make sure that you have a free Heroku account, and that you have Node.js and npm installed.
 1. Download the Heroku CLI (Command line interface).
 1. Log in using the email address and password you used when creating your Heroku account:
-  * '$ heroku login'
+  * ´$ heroku login´
 1. Execute the following commands to clone the sample application:
   * $ git clone https://github.com/FoxMinded/tarkvaraprojektOS.git
   * $ cd tarkvaraprojektOS
