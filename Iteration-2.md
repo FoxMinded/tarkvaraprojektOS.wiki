@@ -10,7 +10,7 @@
 * [[Continuous Integration|_Continuous Integration]]
 * [Scope](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Project-plan)
 * [Detailed Requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
-* UI mockups
+* [[UI mockups|_UI mockups]]
 * VCS
 * Issue tracker
 * [[Customer meeting notes|_Customer meeting]]
