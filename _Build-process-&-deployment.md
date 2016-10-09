@@ -12,4 +12,4 @@
 1. Make sure that you have a free Heroku account, and that you have Node.js and npm installed.
 1. Download the Heroku CLI (Command line interface).
 1. Log in using the email address and password you used when creating your Heroku account
-    * $ heroku login
+  * $ heroku login
