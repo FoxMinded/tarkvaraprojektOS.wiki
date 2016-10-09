@@ -8,7 +8,7 @@ User has already created at least one graph.
 1. User pushes the button 'Add another graph'.
 2. Input data possibilities are reset for the user while the data from the first graph is still visualized on a graph underneath.
 3. User goes through the process of creating a new graph as described in the use case of 'Visualizing single dataset'.
-4. New graph is created below(?next to?) the old graph(s). 
+4. New graph is created below the old graph(s). 
 
 ### Alternate scenario: 
 1. User pushes the button 'Add another graph'. An error message appears with the message that too many graphs are already visualized.
