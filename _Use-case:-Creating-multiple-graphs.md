@@ -23,3 +23,5 @@ User has already created at least one graph.
 
 [Functional requirements](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Functional-requirements)
 
+### Related mockup
+[Multiple graphs](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_UI-mockups#multiple-graphs)
