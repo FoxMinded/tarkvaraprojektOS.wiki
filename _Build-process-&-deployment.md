@@ -26,3 +26,10 @@
   * `$ heroku open`
 
 If any problems occur, please read [Getting started with Node.js on Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs)
+
+## Running tests locally with Nightwatch.js
+1. Download or clone the project, install dependencies (mentioned above)
+1. Make sure you have Java verson 7 or higher 
+1. Make sure you have Chrome web browser
+1. Navigate to the project folder and run all tests with:
+  * `$ node nightwatch`
