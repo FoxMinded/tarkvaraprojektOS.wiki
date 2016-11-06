@@ -1,4 +1,6 @@
 ## For iteration 3 the following features are supported by the system:
-* **The user is able to generate multiple graphs**
-* **The user is able to combine different graphs**
-* **The user is able to delete a graph**
+* **The user is able to generate multiple graphs**. After having configured one graph and generated it. The user can create another graphs by changing the already configured values and hitting the button "generate graph". When the API didn't give any results, then a message of that would be given of that to the user.  
+* **The user is able to combine different graphs**. After the user has created multiple graphs then in the model view, after clicking the button "Combine", a new combined graph is generated when there are up to 2 different units.  
+* **The user is able to delete a graph**. After clicking the graph, the modal view has a button "Delete" after with the user would be directed to the new main page. 
+
+Known bugs. One can generate graph with, in the data sense, an identical graph. After combining graphs and clicking on the graph, the graph flashes between different graphs when moving the mouse around the graph area.  
