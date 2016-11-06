@@ -11,7 +11,7 @@ User has generated at least two graphs.
 The graph is scaled appropriately and displayed.
 
 ### Alternate scenario:
-1. No possibility of combining datasets exists for the two given graphs. (First graph already has two Y-axes which are different from second graph Y-axes.
+1. No possibility of combining datasets exists for the two given graphs. (First graph already has two Y-axes which are different from second graph Y-axes)
 1. No new graph is displayed.
 
 ### Functional requirement covered:
