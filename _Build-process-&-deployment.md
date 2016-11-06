@@ -31,5 +31,5 @@ If any problems occur, please read [Getting started with Node.js on Heroku](http
 1. Download or clone the project, install dependencies (mentioned above)
 1. Make sure you have Java verson 7 or higher 
 1. Make sure you have Chrome web browser
-1. Navigate to the project folder and run all tests with:
+1. Navigate to the project folder and run tests with:
   * `$ node nightwatch`
