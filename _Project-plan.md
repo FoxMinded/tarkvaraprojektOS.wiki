@@ -44,5 +44,5 @@ A task is DONE when the task's assignee has marked corresponding issue from the 
         * [Iteration 3 tasks in issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues?q=is%3Aissue+milestone%3A%22Iteration+3+milestone%22)
 
     * Iteration 4 tasks:
-        * functionality in application covers all requirements. 
+        * functionality in application covers all requirements. Checking usability with different browsers. Removing all known bugs. Add functionality - show permalinks. Improving overall look of the application.
         * [Iteration 4 tasks in issue tracker](https://github.com/FoxMinded/tarkvaraprojektOS/issues?q=is%3Aissue+milestone%3A%22Iteration+4+milestone%22)
