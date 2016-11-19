@@ -19,4 +19,3 @@ Taking requirements into account, check the functionality of the application and
 
 - In the requirements, it says that users should be able to renew the password but the email with the reset link doesn't arrive.
 - The leaderboard doesn't work (UC19)
-- The user creation doesn't imply full name like it is described in the specs (UC9)
