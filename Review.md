@@ -1,8 +1,8 @@
 #Code Review
 
-Pull the code from the source code repository, build it and analyze the source code. List the bugs you found, design issues, antipatterns, inefficient code
+- The user account information is openly in UsersTableSeeders.php. Maybe it would be a good idea to not put the passwords in that form to the Github repository.
 
--The login and reset page doesn't look anything like the main page and there is a navigation button that doesn't do anything.
+- The login and reset page doesn't look anything like the main page and there is a navigation button that doesn't do anything.
 
 - In the login page there are weird fields with contents "test_first" and "test_last"
 
