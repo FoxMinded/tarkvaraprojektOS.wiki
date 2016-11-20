@@ -4,7 +4,7 @@
 
 - The login and reset page doesn't look anything like the main page and there is a navigation button that doesn't do anything.
 
-- In the login page there are weird fields with contents "test_first" and "test_last"
+- In the login page there are weird fields with contents "test_first" and "test_last" (probably these should be in the fields for first name and last name)
 
 - When one has completed a test correctly then it replies that it was right but the score still remains at 0
 
