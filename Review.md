@@ -15,8 +15,11 @@ Pull the code from the source code repository, build it and analyze the source c
 
 #Acceptance test
 
-Taking requirements into account, check the functionality of the application and verify whether it corresponds to the requirements. Make sure what features are supposed to work in the version you are conducting tests upon, you might need to communicate with the reviewed team for this
-
-- In the requirements, it says that users should be able to renew the password but the email with the reset link doesn't arrive.
+- In the requirements, it says that users should be able to renew the password but the email with the reset link doesn't arrive. (UC15)
 - The leaderboard doesn't work (UC19)
-- Administrator can't change the pictures in the main page. 
+- Administrator can't change the pictures in the main page. (Func req. nr 24)
+- The administrator can't see leaderboard (from leaderboard button one is directed to maintanance page for the main page (pealehe haldus)) (UC11) and with that UC10 (resetting the leaderboard) is not fulfilled because the leaderboard view doesn't emerge.
+- There was no sign that admins would be able to export the exercise in XML format.
+- Super-Administrator is not able to make new administrator accounts. The according button directs to the maintanace page for the main page.
+
+-
