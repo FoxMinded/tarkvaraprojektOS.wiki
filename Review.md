@@ -1,3 +1,5 @@
+We reviewed [Nupuvere](https://github.com/mpeedosk/nupuvere) team.
+
 #Code Review
 
 - Well structured, minimally commented code. I liked that they even had referenced some of materials they had used from where they adapted the code. Also, the names of variables and functions were self-explanatory, which was nice. There were some places where camelCase and snake_case were simultaneously used.   
