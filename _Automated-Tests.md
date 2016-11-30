@@ -3,7 +3,6 @@
 
 ## How to run tests
 * To see how to run tests locally: [running tests locally](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Build-process-&-deployment#running-tests-locally-with-nightwatchjs) 
-* To view automated tests via Shippable: TODO
 
 ## Core use cases covered by tests
 Tests location: [https://github.com/FoxMinded/tarkvaraprojektOS/tree/master/tests](https://github.com/FoxMinded/tarkvaraprojektOS/tree/master/tests)
