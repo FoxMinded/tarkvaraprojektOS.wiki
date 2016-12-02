@@ -11,3 +11,4 @@ Tests location: [https://github.com/FoxMinded/tarkvaraprojektOS/tree/master/test
 * Combining graphs
 * Message if some forms are not filled
 * Message if there is no data to display 
+* Permalink generation
