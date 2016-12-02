@@ -1,1 +1,1 @@
-functionalities: permalinks
+For fourth iteration sharing with permalinks was implemented. 
