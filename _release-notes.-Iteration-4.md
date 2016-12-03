@@ -1,4 +1,4 @@
-# New feature
+# New features
 * For fourth iteration sharing with permalinks was implemented. 
 * Cancellation of combining process
 * Improving chart style
