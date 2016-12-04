@@ -28,6 +28,5 @@ after that the graph should be removed
 
 <img src="https://s15.postimg.org/gza59nxnv/before_Remove.png" width="485"/> <img src="https://s16.postimg.org/bsp5kg451/after_Remove.png" width="485"/>  
 
-                        before                                                     after
 
 
