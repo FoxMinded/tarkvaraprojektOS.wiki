@@ -26,6 +26,7 @@ After [creating a graph](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Ma
 ![click remove](https://s15.postimg.org/tgx7oavff/click_Remove.png)
 after that the graph should be removed
 
-<img src="https://s15.postimg.org/gza59nxnv/before_Remove.png" width="300"/> <img src="https://s16.postimg.org/bsp5kg451/after_Remove.png" width="300"/>
+<img src="https://s15.postimg.org/gza59nxnv/before_Remove.png" width="485"/> <img src="https://s16.postimg.org/bsp5kg451/after_Remove.png" width="485"/>
+                        before                                                     after
 
 
