@@ -1,12 +1,12 @@
 ## The user should be able to visualize a single graph
 Select a point on map
 ![select point](https://s11.postimg.org/tbl4pv6fn/select_Point.png)
-Select dataset, variable, grgaph style and date interval(optional)
+Select dataset, variable, graph style and date interval(optional)
 ![select variables](https://s3.postimg.org/oesw6bmzn/variable_Selection.png)
 Click "Generate graph" and graph should appear
 ![generate graph](https://s12.postimg.org/io94u27sd/generate_Graph.png)
 ## The user should be able to create multiple graphs from different datasets side by side on the same page
-Act like in functionality [https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Manual-tests#the-user-should-be-able-to-visualize-a-single-graph]("The user should be able to visualize a single graph") two or more times and two or more graphs should appear
+Act like in functionality [viualize a single graph](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Manual-tests#the-user-should-be-able-to-visualize-a-single-graph) two or more times and two or more graphs should appear
 ![multiple graphs](https://s11.postimg.org/50ojt2sqr/multiple_Graphs.png)
 ## The user should be able to combine different dataset graphs into one
 Make sure you have two or more graphs like in [create multiple graphs](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Manual-tests#the-user-should-be-able-to-create-multiple-graphs-from-different-datasets-side-by-side-on-the-same-page) click on one of the graphs you like to combine a separate modal window should appear and click button combine
