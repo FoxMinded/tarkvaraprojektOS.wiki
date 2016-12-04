@@ -15,7 +15,7 @@ allowed. Ignoring the tag [Line 124]
 * End tag br. [Line 178]
 * input::-webkit-calendar-picker-indicator {opacity: 100;} is redundant and removed [Line 23].
 
-**Review also mentioned that there was requirement(mentioned below) that does not have issue linked to it nor was it selectable in the application - this requirement is old and somehow we missed to remove it:**
+**Review also noticed us that there was a requirement(mentioned below) that does not have issue linked to it nor was it selectable in the application - this requirement is old and somehow we missed to remove it:**
 * The user should be able to select station (when the dataset has stations) from where the
 weather data is collected. If currently viewed dataset doesn't include stations then there is no
 option to choose station. If there are stations available, user can select multiple stations to
