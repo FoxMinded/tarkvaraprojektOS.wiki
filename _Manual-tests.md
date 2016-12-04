@@ -24,9 +24,9 @@ after that a link next to the button appears
 ## The user should be able to remove graph by clicking "remove" button
 After [creating a graph](https://github.com/FoxMinded/tarkvaraprojektOS/wiki/_Manual-tests#the-user-should-be-able-to-visualize-a-single-graph) click on it and a modal view should appear, click button "Remove"
 ![click remove](https://s15.postimg.org/tgx7oavff/click_Remove.png)
-after that the graph should be removed
+after that the graph should be removed(before - after)
 
-<img src="https://s15.postimg.org/gza59nxnv/before_Remove.png" width="485"/> <img src="https://s16.postimg.org/bsp5kg451/after_Remove.png" width="485"/>  
+<img src="https://s15.postimg.org/gza59nxnv/before_Remove.png" width="485"/> <img src="https://s16.postimg.org/bsp5kg451/after_Remove.png" width="485"/>
 
 
 
