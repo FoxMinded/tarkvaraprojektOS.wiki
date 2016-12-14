@@ -12,4 +12,4 @@ Team communication and division of work went well. Also we were able to do nearl
 
 # What should have been done differently?
 
-More persistent communication with the client. 
+More persistent communication with the client also we should have been more importunate on making appointments with the client. On technical side, because we had some problems with Shippable and Selenium we should have explored other CI platforms as well.
