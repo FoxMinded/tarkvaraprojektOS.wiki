@@ -1,6 +1,6 @@
 # Introduction
 
-In this group 2 people worked on PlanetOS's dashboard. It was a single page application that communicates with PlanetOS's API, to make the query process easier and the results more visual and graspable for the user. The user can generate single graphs and combine them with each other. Also, the user can share a certain graphs.
+In this group 2 people worked on PlanetOS's dashboard. It is meant to be an example project to showcase what is possible to build with the API. It was a single page application that communicates with PlanetOS's API, to make the query process easier and the results more visual and graspable for the user. The user can generate single graphs and combine them with each other. Also, the user can share a certain graphs.
 
 # Technical overview
 
